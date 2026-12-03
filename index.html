@@ -1,0 +1,1261 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Pinnamaneni Rani Annapurna — AI and Data Analytics Portfolio">
+<title>Annapurna | AI & Data Analytics</title>
+
+<style>
+:root {
+    --bg: #0b0b12;
+    --card: #15151f;
+    --text: #f5f3ff;
+    --muted: #aaa9bb;
+    --accent: #b9a7ff;
+    --border: #2b2939;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+body.light {
+    --bg: #f7f6fc;
+    --card: #ffffff;
+    --text: #171525;
+    --muted: #575568;
+    --accent: #6741c7;
+    --border: #ddd8eb;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+.container {
+    width: min(1150px, 90%);
+    margin: auto;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-inner {
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+.theme-btn {
+    background: var(--card);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+}
+
+.hero {
+    min-height: 85vh;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    align-items: center;
+    gap: 60px;
+    padding: 80px 0;
+}
+
+.status {
+    display: inline-block;
+    color: #55b98c;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.intro {
+    color: var(--muted);
+    font-size: 19px;
+}
+
+h1 {
+    font-size: clamp(44px, 6vw, 82px);
+    line-height: 1.08;
+    letter-spacing: -3px;
+    margin: 20px 0;
+}
+
+.accent {
+    color: var(--accent);
+}
+
+.hero p {
+    color: var(--muted);
+    max-width: 650px;
+    margin: 20px 0;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    border-radius: 30px;
+    padding: 13px 25px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: transform .25s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+}
+
+.primary {
+    background: var(--accent);
+    color: var(--bg);
+}
+
+.secondary {
+    border: 1px solid var(--accent);
+    color: var(--accent);
+}
+
+.hero-art {
+    aspect-ratio: 1;
+    display: grid;
+    place-items: center;
+    position: relative;
+    isolation: isolate;
+}
+
+.orbit {
+    position: absolute;
+    width: 90%;
+    height: 48%;
+    border: 1px solid var(--accent);
+    border-radius: 50%;
+    opacity: .45;
+}
+
+.orbit:nth-child(1) {
+    transform: rotate(35deg);
+}
+
+.orbit:nth-child(2) {
+    transform: rotate(-35deg);
+}
+
+.orbit:nth-child(3) {
+    transform: rotate(90deg);
+}
+
+.core {
+    width: 145px;
+    height: 145px;
+    border: 1px solid var(--accent);
+    background: var(--card);
+    border-radius: 50%;
+    display: grid;
+    place-content: center;
+    text-align: center;
+    box-shadow: 0 0 80px #9672ff35;
+    animation: float 4s ease-in-out infinite;
+}
+
+.core strong {
+    font-size: 55px;
+    color: var(--accent);
+    line-height: 1.2;
+}
+
+.core small {
+    color: var(--muted);
+    letter-spacing: 2px;
+}
+
+@keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+}
+
+section {
+    padding: 85px 0;
+    border-top: 1px solid var(--border);
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+h2 {
+    font-size: clamp(30px, 4vw, 48px);
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.section-desc {
+    color: var(--muted);
+    max-width: 700px;
+    margin-bottom: 35px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 28px;
+    border-radius: 20px;
+    transition: transform .3s, border-color .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+.card h3 {
+    font-size: 22px;
+    margin: 10px 0;
+    line-height: 1.35;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.number {
+    font-size: 13px;
+    color: var(--accent);
+    letter-spacing: 2px;
+}
+
+.skill-icon {
+    color: var(--accent);
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.tag {
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.filter {
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 30px;
+    padding: 9px 18px;
+    font-size: 13px;
+}
+
+.filter.active {
+    background: var(--accent);
+    color: var(--bg);
+}
+
+.project-art {
+    height: 145px;
+    background:
+        radial-gradient(circle at 80% 20%, #9876ff35, transparent 60%),
+        repeating-linear-gradient(
+            90deg,
+            transparent 0 29px,
+            #9876ff15 29px 30px
+        );
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent);
+    font-size: 38px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.project-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 20px;
+}
+
+.project-type {
+    font-size: 11px;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.case-btn {
+    color: var(--accent);
+    background: none;
+    border: none;
+    padding: 18px 0 0;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.timeline {
+    border-left: 2px solid var(--border);
+    margin-left: 8px;
+    padding-left: 30px;
+}
+
+.timeline-item {
+    position: relative;
+    padding-bottom: 35px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -37px;
+    top: 8px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--accent);
+}
+
+.timeline-item h3 {
+    margin: 5px 0;
+    font-size: 23px;
+}
+
+.timeline-item p {
+    color: var(--muted);
+}
+
+.date {
+    font-size: 12px;
+    color: var(--accent);
+    letter-spacing: 1px;
+}
+
+.cert-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.cert {
+    padding: 20px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--card);
+}
+
+.cert small {
+    display: block;
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+.contact {
+    text-align: center;
+    padding: 100px 0;
+}
+
+.contact .buttons {
+    justify-content: center;
+}
+
+.contact p {
+    color: var(--muted);
+}
+
+footer {
+    padding: 25px 0;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    text-align: center;
+    font-size: 13px;
+}
+
+dialog {
+    background: var(--card);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 35px;
+    width: min(650px, 90vw);
+    max-height: 85vh;
+    overflow-y: auto;
+    margin: auto;
+}
+
+dialog::backdrop {
+    background: #000b;
+    backdrop-filter: blur(5px);
+}
+
+dialog h3 {
+    margin-top: 22px;
+    color: var(--accent);
+}
+
+dialog p {
+    color: var(--muted);
+}
+
+.close {
+    float: right;
+    background: transparent;
+    border: none;
+    color: var(--text);
+    font-size: 28px;
+}
+
+.reveal {
+    animation: appear .65s ease both;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 750px) {
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        min-height: auto;
+        padding: 65px 0;
+    }
+
+    .hero-art {
+        max-width: 280px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .grid, .cert-list {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-inner {
+        padding: 12px 0;
+    }
+
+    .nav-links {
+        gap: 13px;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 55px 0;
+    }
+
+    h1 {
+        letter-spacing: -2px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <div class="container nav-inner">
+        <a class="logo" href="#home">AP.</a>
+
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#resumes">Resume</a>
+            <a href="#contact">Contact</a>
+            <button class="theme-btn" id="themeBtn"
+                aria-label="Switch color theme">☀</button>
+        </div>
+    </div>
+</nav>
+
+<main class="container">
+
+<!-- HERO -->
+<header class="hero" id="home">
+    <div class="reveal">
+        <span class="status">
+            ● OPEN TO CAREER OPPORTUNITIES
+        </span>
+
+        <div class="intro">
+            Hello, I'm Pinnamaneni Rani Annapurna.
+        </div>
+
+        <h1>
+            Turning data into
+            <span class="accent">intelligent solutions.</span>
+        </h1>
+
+        <p>
+            An aspiring AI and Data Analytics professional
+            passionate about transforming complex data into
+            meaningful insights, building intelligent models,
+            and solving real-world business problems.
+        </p>
+
+        <p>
+            Data Analytics · Machine Learning · Deep Learning
+            · Generative AI
+        </p>
+
+        <div class="buttons">
+            <a href="#projects" class="btn primary">
+                Explore my work ↗
+            </a>
+            <a href="#resumes" class="btn secondary">
+                View Resume ↓
+            </a>
+        </div>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+        <div class="orbit"></div>
+        <div class="orbit"></div>
+        <div class="orbit"></div>
+
+        <div class="core">
+            <strong>AI</strong>
+            <small>DATA / INSIGHT</small>
+        </div>
+    </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="eyebrow">01 / ABOUT ME</div>
+
+    <h2>Curiosity meets practice.</h2>
+
+    <p class="section-desc">
+        I am a Computer Science and Engineering graduate
+        from Dhanekula Institute of Engineering and Technology,
+        with hands-on training in artificial intelligence,
+        machine learning and data analytics.
+    </p>
+
+    <div class="grid">
+        <div class="card">
+            <h3>My Background</h3>
+            <p>
+                Through my training at Calibo and internships
+                at Blackbucks and AIMERS Society, I have gained
+                exposure to data analysis, predictive modeling,
+                AI applications and software development.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>My Career Focus</h3>
+            <p>
+                I am interested in opportunities involving
+                data analytics, AI business analysis, AI
+                solutions and model evaluation, where I can
+                combine technical knowledge with business
+                problem-solving.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <div class="eyebrow">02 / CAPABILITIES</div>
+    <h2>Four ways I work.</h2>
+
+    <p class="section-desc">
+        Combining analytical thinking, technical foundations
+        and continuous learning.
+    </p>
+
+    <div class="grid">
+
+        <article class="card">
+            <div class="number">01</div>
+            <div class="skill-icon">BI ↗</div>
+            <h3>Data Analytics & Business Intelligence</h3>
+            <p>
+                Data cleaning, exploratory analysis,
+                visualization, KPI reporting and business insights.
+            </p>
+
+            <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">SQL</span>
+                <span class="tag">Power BI</span>
+                <span class="tag">Pandas</span>
+                <span class="tag">NumPy</span>
+                <span class="tag">Matplotlib</span>
+                <span class="tag">Seaborn</span>
+                <span class="tag">DBIM</span>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="number">02</div>
+            <div class="skill-icon">ML ↗</div>
+            <h3>Machine Learning</h3>
+            <p>
+                Supervised and unsupervised learning,
+                model comparison, feature preparation
+                and performance evaluation.
+            </p>
+
+            <div class="tags">
+                <span class="tag">Scikit-learn</span>
+                <span class="tag">Regression</span>
+                <span class="tag">Classification</span>
+                <span class="tag">Random Forest</span>
+                <span class="tag">K-Means</span>
+                <span class="tag">PCA</span>
+                <span class="tag">ROC-AUC</span>
+                <span class="tag">Cross-validation</span>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="number">03</div>
+            <div class="skill-icon">DL ↗</div>
+            <h3>Deep Learning & NLP</h3>
+            <p>
+                Practical learning in neural networks,
+                computer vision, sequence modeling
+                and natural language processing.
+            </p>
+
+            <div class="tags">
+                <span class="tag">TensorFlow</span>
+                <span class="tag">Keras</span>
+                <span class="tag">PyTorch</span>
+                <span class="tag">ANN</span>
+                <span class="tag">CNN</span>
+                <span class="tag">RNN</span>
+                <span class="tag">LSTM</span>
+                <span class="tag">Transformers</span>
+                <span class="tag">YOLO</span>
+            </div>
+        </article>
+
+        <article class="card">
+            <div class="number">04</div>
+            <div class="skill-icon">AI ↗</div>
+            <h3>Generative AI</h3>
+            <p>
+                Currently exploring large language models,
+                prompt engineering and efficient model adaptation.
+            </p>
+
+            <div class="tags">
+                <span class="tag">LLMs</span>
+                <span class="tag">Prompt Engineering</span>
+                <span class="tag">RAG Fundamentals</span>
+                <span class="tag">Fine-tuning</span>
+                <span class="tag">LoRA</span>
+                <span class="tag">QLoRA</span>
+                <span class="tag">Embeddings</span>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <div class="eyebrow">03 / PROOF OF WORK</div>
+    <h2>Ideas backed by data.</h2>
+
+    <p class="section-desc">
+        Selected academic projects, practical training
+        use cases and AI learning experiments.
+    </p>
+
+    <div class="filters">
+        <button class="filter active" data-filter="All">All</button>
+        <button class="filter" data-filter="Analytics">Analytics</button>
+        <button class="filter" data-filter="ML">Machine Learning</button>
+        <button class="filter" data-filter="DL">Deep Learning</button>
+        <button class="filter" data-filter="NLP">NLP</button>
+        <button class="filter" data-filter="GenAI">Generative AI</button>
+    </div>
+
+    <div class="grid" id="projectGrid"></div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+    <div class="eyebrow">04 / MY JOURNEY</div>
+    <h2>Experience & Education.</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <span class="date">TECHNICAL TRAINING</span>
+            <h3>Calibo — Trainee</h3>
+            <p>
+                Practical learning in Python, SQL, business
+                analytics, machine learning, deep learning,
+                NLP and Generative AI through hands-on use cases.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <span class="date">MAY 2025 — JULY 2025</span>
+            <h3>Blackbucks — MERN Stack Internship</h3>
+            <p>
+                Gained practical exposure to MongoDB,
+                Express.js, React.js, Node.js and
+                front-end and back-end integration.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <span class="date">MAY 2024 — JULY 2024</span>
+            <h3>AIMERS Society — AI Virtual Internship</h3>
+            <p>
+                Explored AI-powered applications, chatbot
+                concepts, data visualization and predictive models.
+            </p>
+        </div>
+
+        <div class="timeline-item">
+            <span class="date">JUNE 2022 — APRIL 2026</span>
+            <h3>B.Tech — Computer Science & Engineering</h3>
+            <p>Dhanekula Institute of Engineering and Technology</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+    <div class="eyebrow">05 / CONTINUOUS LEARNING</div>
+    <h2>Certifications & Achievements.</h2>
+
+    <div class="cert-list">
+        <div class="cert">
+            Python Foundation
+            <small>Infosys Springboard</small>
+        </div>
+        <div class="cert">
+            Machine Learning Foundation
+            <small>Infosys Springboard</small>
+        </div>
+        <div class="cert">
+            Artificial Intelligence Foundation
+            <small>Infosys Springboard</small>
+        </div>
+        <div class="cert">
+            Oracle Cloud AI Infrastructure
+            <small>Oracle</small>
+        </div>
+        <div class="cert">
+            Responsive Web Designing Foundation
+            <small>Infosys Springboard</small>
+        </div>
+        <div class="cert">
+            DevOps Foundation
+            <small>Infosys Springboard</small>
+        </div>
+        <div class="cert">
+            C Programming Certification
+            <small>IIT Bombay Spoken Tutorial</small>
+        </div>
+        <div class="cert">
+            C++ Programming Certification
+            <small>IIT Bombay Spoken Tutorial</small>
+        </div>
+    </div>
+
+    <div class="grid" style="margin-top:25px">
+        <div class="card">
+            <h3>Google Cloud Career Launchpad</h3>
+            <p>Selected for the Career Launchpad Program.</p>
+        </div>
+        <div class="card">
+            <h3>Pragathi: Path to Future</h3>
+            <p>Participated in Cohort 3.</p>
+        </div>
+    </div>
+</section>
+
+<!-- RESUMES -->
+<section id="resumes">
+    <div class="eyebrow">06 / CAREER PATHS</div>
+    <h2>Find the right fit.</h2>
+
+    <p class="section-desc">
+        Explore my role-specific professional profiles.
+    </p>
+
+    <div class="grid" id="resumeGrid"></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <div class="eyebrow">07 / LET'S CONNECT</div>
+
+    <h2>
+        Let's build something
+        <span class="accent">meaningful.</span>
+    </h2>
+
+    <p>
+        Open to entry-level opportunities in AI,
+        data analytics and machine learning.
+    </p>
+
+    <p>Vijayawada, Andhra Pradesh, India</p>
+
+    <div class="buttons">
+        <a class="btn primary"
+           href="mailto:anu.pinnamaneni25@gmail.com">
+            Email Me ↗
+        </a>
+
+        <a class="btn secondary"
+           href="https://github.com/Pinnamaneni-Annapurna25"
+           target="_blank" rel="noopener noreferrer">
+            GitHub ↗
+        </a>
+
+        <a class="btn secondary"
+           href="https://linkedin.com/in/pinnamaneniannapurna"
+           target="_blank" rel="noopener noreferrer">
+            LinkedIn ↗
+        </a>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    © <span id="year"></span> Pinnamaneni Rani Annapurna.
+    Built with curiosity, code and continuous learning.
+</footer>
+
+<!-- PROJECT CASE STUDY POPUP -->
+<dialog id="projectDialog">
+    <button class="close" id="closeDialog"
+        aria-label="Close case study">×</button>
+    <div id="dialogContent"></div>
+</dialog>
+
+<script>
+
+// PROJECT DATA
+// Add your actual GitHub URLs and screenshots below.
+
+const projects = [
+    {
+        title: "Retail Sales Pulse",
+        category: "Analytics",
+        art: "BI / 01",
+        type: "Training Project",
+        summary: "Business analysis and weekly sales data pipeline.",
+        problem: "Understand revenue trends and store performance across 12 retail stores.",
+        approach: "Analyzed store and category revenue, explored weekly trends, validated API data and identified unusual sales patterns.",
+        value: "Supports performance monitoring and evidence-based retail decisions.",
+        tools: ["Python", "Pandas", "Power BI", "JSON", "EDA"],
+        url: "https://github.com/Pinnamaneni-Annapurna25/Retail-Sales-Pulse-Analysis",
+        image: ""
+    },
+    {
+        title: "Customer Churn Prediction",
+        category: "ML",
+        art: "ML / 02",
+        type: "Training Project",
+        summary: "Identifying customers who may discontinue a service.",
+        problem: "Identify potential customer churn to support retention strategies.",
+        approach: "Compared classification models, evaluated confusion matrices, precision, recall and F1-score, and explored threshold tuning.",
+        value: "Could help prioritize retention outreach while balancing false positives.",
+        tools: ["Python", "Scikit-learn", "Classification"],
+        url: "https://github.com/Pinnamaneni-Annapurna25/Customer-Churn-Prediction",
+        image: ""
+    },
+    {
+        title: "Hospital Readmission Risk Prediction",
+        category: "DL",
+        art: "DL / 03",
+        type: "Training Project",
+        summary: "Predictive modeling using a Multi-Layer Perceptron.",
+        problem: "Explore whether patient-related data can support readmission risk prediction.",
+        approach: "Developed an MLP-based classification workflow using TensorFlow and Keras, with data preparation and model evaluation.",
+        value: "Demonstrates predictive analytics in healthcare. Not a clinically validated tool.",
+        tools: ["TensorFlow", "Keras", "Python", "MLP"],
+        url: "https://github.com/Pinnamaneni-Annapurna25/Hospital-Readmission-Risk-Prediction",
+        image: ""
+    },
+    {
+        title: "Customer Segmentation",
+        category: "ML",
+        art: "ML / 04",
+        type: "Training Project",
+        summary: "Understanding customer groups through clustering.",
+        problem: "Identify customer groups with similar characteristics.",
+        approach: "Explored K-Means clustering, feature scaling, PCA, elbow analysis and silhouette scores.",
+        value: "Supports customer profiling and potential targeted engagement.",
+        tools: ["K-Means", "PCA", "Scikit-learn"],
+        url: "",
+        image: ""
+    },
+    {
+        title: "Banking Fraud Detection",
+        category: "Analytics",
+        art: "BI / 05",
+        type: "Training Project",
+        summary: "Exploratory analysis of suspicious transaction patterns.",
+        problem: "Understand transaction characteristics associated with fraud.",
+        approach: "Explored transaction types, outliers, time patterns, device information and suspicious transaction rules.",
+        value: "Provides analytical insights for investigating potentially risky transactions.",
+        tools: ["Python", "Pandas", "NumPy", "EDA"],
+        url: "https://github.com/Pinnamaneni-Annapurna25/PYTHON/blob/main/Banking_Fraud_EDA_Annapurna%20Pinnamaneni.ipynb",
+        image: ""
+    },
+    {
+        title: "Object Detection using YOLO",
+        category: "DL",
+        art: "CV / 06",
+        type: "Academic Project",
+        summary: "Real-time object detection using computer vision.",
+        problem: "Detect and classify objects in images.",
+        approach: "Implemented YOLO-based object detection, including image preprocessing, model training and evaluation.",
+        value: "Demonstrates practical computer vision and object localization.",
+        tools: ["YOLO", "Python", "Computer Vision"],
+        url: "https://github.com/Pinnamaneni-Annapurna25/Object-Detection-YOLO",
+        image: ""
+    },
+    {
+        title: "Toxic Comment Detection",
+        category: "NLP",
+        art: "NLP / 07",
+        type: "Training Project",
+        summary: "Exploring automated detection of toxic text.",
+        problem: "Identify potentially harmful comments in textual data.",
+        approach: "Explored text preparation, NLP techniques and classification workflows.",
+        value: "Demonstrates how NLP can support content moderation workflows.",
+        tools: ["Python", "NLP", "Classification"],
+        url: "https://github.com/Pinnamaneni-Annapurna25/Toxic-Comment-Detection",
+        image: ""
+    },
+    {
+        title: "MNIST Sequence Experiment",
+        category: "DL",
+        art: "DL / 08",
+        type: "Learning Experiment",
+        summary: "Comparing neural architectures for digit recognition.",
+        problem: "Understand how different architectures process image sequences.",
+        approach: "Explored row-wise and pixel-wise MNIST representations using RNN, LSTM, GRU, CNN and Transformer architectures.",
+        value: "Supports understanding of architecture trade-offs and sequence modeling.",
+        tools: ["RNN", "LSTM", "GRU", "CNN", "Transformer"],
+        url: "https://github.com/Pinnamaneni-Annapurna25/MNIST-Sequence-Experiment",
+        image: ""
+    },
+    {
+        title: "LLM Fine-tuning with LoRA & QLoRA",
+        category: "GenAI",
+        art: "AI / 09",
+        type: "Learning Experiment",
+        summary: "Exploring parameter-efficient model adaptation.",
+        problem: "Understand how language models can be adapted efficiently.",
+        approach: "Explored LoRA adapters, quantization, QLoRA and response generation workflows.",
+        value: "Builds practical understanding of resource-efficient LLM customization.",
+        tools: ["LLMs", "LoRA", "QLoRA", "PyTorch"],
+        url: "https://github.com/Pinnamaneni-Annapurna25/LLM-Fine-tuning-with-LoRA-QualRA",
+        image: ""
+    },
+    {
+        title: "Early Chronic Disease Detection",
+        category: "ML",
+        art: "QML / 10",
+        type: "Final Year Project",
+        summary: "Exploring quantum machine learning for disease detection.",
+        problem: "Investigate machine learning approaches for early chronic disease detection.",
+        approach: "Academic exploration of quantum machine learning algorithms for predictive healthcare.",
+        value: "Demonstrates interdisciplinary research interests. Not a clinical diagnostic system.",
+        tools: ["Quantum ML", "Machine Learning", "Python"],
+        url: "https://github.com/Pinnamaneni-Annapurna25/Early-Chronic-Disease-Detection",
+        image: ""
+    }
+];
+
+// RESUME DATA
+// Add public-safe PDF paths after uploading your resumes.
+
+const resumes = [
+    {
+        title: "Data Analyst",
+        description: "Python, SQL, Power BI and analytics.",
+        file: "assets/data-analyst.pdf"
+    },
+    {
+        title: "AI Business Analyst",
+        description: "Business analysis and AI solutions.",
+        file: "assets/ai-business-analyst.pdf"
+    },
+    {
+        title: "AI Solutions Associate",
+        description: "AI applications and solution design.",
+        file: "assets/ai-solutions-associate.pdf"
+    },
+    {
+        title: "AI Model Evaluation Associate",
+        description: "Model evaluation and performance analysis.",
+        file: "assets/ai-model-evaluation.pdf"
+    }
+];
+
+// DISPLAY PROJECTS
+
+const projectGrid = document.getElementById("projectGrid");
+const dialog = document.getElementById("projectDialog");
+
+function renderProjects(category = "All") {
+    projectGrid.innerHTML = "";
+
+    projects.forEach((project, index) => {
+        if (category !== "All" && project.category !== category) {
+            return;
+        }
+
+        const card = document.createElement("article");
+        card.className = "card reveal";
+
+        const visual = project.image
+            ? `<img class="project-image"
+                src="${project.image}" alt="${project.title} output">`
+            : `<div class="project-art" aria-hidden="true">
+                ${project.art}
+               </div>`;
+
+        card.innerHTML = `
+            ${visual}
+            <div class="project-type">${project.type}</div>
+            <h3>${project.title}</h3>
+            <p>${project.summary}</p>
+
+            <div class="tags">
+                ${project.tools.map(tool =>
+                    `<span class="tag">${tool}</span>`
+                ).join("")}
+            </div>
+
+            <button class="case-btn" data-index="${index}">
+                Read case study ↗
+            </button>
+        `;
+
+        projectGrid.appendChild(card);
+    });
+}
+
+renderProjects();
+
+// PROJECT FILTERING
+
+document.querySelectorAll(".filter").forEach(button => {
+    button.addEventListener("click", () => {
+        document.querySelectorAll(".filter").forEach(btn => {
+            btn.classList.remove("active");
+        });
+
+        button.classList.add("active");
+        renderProjects(button.dataset.filter);
+    });
+});
+
+// PROJECT POPUP
+
+projectGrid.addEventListener("click", event => {
+    const button = event.target.closest(".case-btn");
+
+    if (!button) return;
+
+    const project = projects[Number(button.dataset.index)];
+
+    document.getElementById("dialogContent").innerHTML = `
+        <div class="eyebrow">${project.type}</div>
+        <h2>${project.title}</h2>
+        <h3>Business Problem</h3>
+        <p>${project.problem}</p>
+
+        <h3>Technical Approach</h3>
+        <p>${project.approach}</p>
+
+        <h3>Potential Value</h3>
+        <p>${project.value}</p>
+
+        <h3>Technologies</h3>
+        <div class="tags">
+            ${project.tools.map(tool =>
+                `<span class="tag">${tool}</span>`
+            ).join("")}
+        </div>
+
+        ${project.url
+            ? `<div class="buttons">
+                <a class="btn primary"
+                   href="${project.url}"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View GitHub Repository ↗
+                </a>
+               </div>`
+            : `<p style="margin-top:20px">
+                Repository link to be added.
+               </p>`
+        }
+    `;
+
+    dialog.showModal();
+});
+
+document.getElementById("closeDialog")
+    .addEventListener("click", () => dialog.close());
+
+dialog.addEventListener("click", event => {
+    if (event.target === dialog) dialog.close();
+});
+
+// DISPLAY RESUMES
+
+document.getElementById("resumeGrid").innerHTML =
+    resumes.map(resume => `
+        <article class="card">
+            <div class="number">PROFESSIONAL PROFILE</div>
+            <h3>${resume.title}</h3>
+            <p>${resume.description}</p>
+
+            <div class="buttons">
+                ${resume.file
+                    ? `<a class="btn secondary"
+                        href="${resume.file}"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        View Resume ↗
+                       </a>`
+                    : `<a class="btn secondary"
+                        href="mailto:anu.pinnamaneni25@gmail.com?subject=${encodeURIComponent(resume.title + " Resume Request")}">
+                        Request Resume ↗
+                       </a>`
+                }
+            </div>
+        </article>
+    `).join("");
+
+// DARK AND LIGHT MODE
+
+const themeBtn = document.getElementById("themeBtn");
+
+themeBtn.addEventListener("click", () => {
+    document.body.classList.toggle("light");
+
+    themeBtn.textContent =
+        document.body.classList.contains("light") ? "☾" : "☀";
+});
+
+// FOOTER YEAR
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
